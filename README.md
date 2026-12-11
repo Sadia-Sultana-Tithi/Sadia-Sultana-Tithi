@@ -25,7 +25,7 @@
 |---|---|---|
 | [Motor-Imagery EEG Decoding](https://github.com/Sadia-Sultana-Tithi/neuroscience_motor_task_classification) | Decoding imagined left vs right hand movements from 64-channel EEG (PhysioNet); ERD analysis, CSP, Riemannian and cross-subject models | MNE, pyRiemann, scikit-learn |
 | [DeepSaliency](https://github.com/Sadia-Sultana-Tithi/DeepSaliency) | Where do children with autism look? Gaze statistics and saliency models (UNISAL, transfer learning, GazeGAN) on Saliency4ASD | PyTorch, timm |
-| [30 Days of Python for Neuroscience](https://github.com/Sadia-Sultana-Tithi/30-Day-Python-for-Neuroscience) | Four-week path from Python basics to NumPy, pandas, statistics and an EEG research project showing alpha suppression during mental arithmetic | NumPy, pandas, SciPy, MNE |
+| [30 Days of Python for Neuroscience](https://github.com/Sadia-Sultana-Tithi/30-Day-Python-for-Neuroscience) | My learning log from a month of Python for neuroscience: notes and practice, ending with an EEG project on alpha waves during mental arithmetic | NumPy, pandas, SciPy, MNE |
 | [Academic Factors Analysis](https://github.com/Sadia-Sultana-Tithi/academic-factors-analysis) | Survey study of lifestyle, socio-economic and psychological factors behind university students' CGPA | Survey design, statistics |
 
 ### Data science, SQL & explainable AI
