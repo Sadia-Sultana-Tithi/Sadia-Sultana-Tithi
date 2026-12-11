@@ -11,12 +11,13 @@
 
 # 🔬 Featured Projects
 
-### Medical imaging & deep learning
+### Medical imaging, biosignals & deep learning
 | Project | What it does | Stack |
 |---|---|---|
 | [Brain Tumor Segmentation](https://github.com/Sadia-Sultana-Tithi/Brain-Tumor-Segmentation) | U-Net segmentation of glioma sub-regions on multimodal MRI (BraTS 2021), evaluated in 3D per patient | PyTorch, nibabel |
 | [Brain Bleed Detection](https://github.com/Sadia-Sultana-Tithi/brain-bleed-detection) | Detection of intracranial haemorrhage and its five subtypes on head CT (RSNA), with scan-level evaluation and Grad-CAM | PyTorch, timm, OpenCV |
 | [Diabetic Retinopathy Grading](https://github.com/Sadia-Sultana-Tithi/Diabetic-Retinopathy-Grading) | Five-level DR grading of fundus photographs (APTOS 2019) with quadratic weighted kappa and referable-DR analysis | PyTorch, timm |
+| [ECG Arrhythmia Classification](https://github.com/Sadia-Sultana-Tithi/ECG-Arrhythmia-Classification) | 12 heart-rhythm classes from 12-lead ECGs (PTB-XL): interpretable feature model vs 1D ResNet, macro AUC 0.957 on the official test fold | PyTorch, scikit-learn, wfdb |
 | [Pneumonia Detection](https://github.com/Sadia-Sultana-Tithi/Pneumonia-Detection-Chest-XRay) | Pneumonia vs normal chest X-ray classification with threshold tuning, bootstrap CIs and Grad-CAM | PyTorch, timm |
 
 ### Neuroscience, attention & behaviour
@@ -24,14 +25,16 @@
 |---|---|---|
 | [Motor-Imagery EEG Decoding](https://github.com/Sadia-Sultana-Tithi/neuroscience_motor_task_classification) | Decoding imagined left vs right hand movements from 64-channel EEG (PhysioNet); ERD analysis, CSP, Riemannian and cross-subject models | MNE, pyRiemann, scikit-learn |
 | [DeepSaliency](https://github.com/Sadia-Sultana-Tithi/DeepSaliency) | Where do children with autism look? Gaze statistics and saliency models (UNISAL, transfer learning, GazeGAN) on Saliency4ASD | PyTorch, timm |
+| [30 Days of Python for Neuroscience](https://github.com/Sadia-Sultana-Tithi/30-Day-Python-for-Neuroscience) | Four-week path from Python basics to NumPy, pandas, statistics and an EEG research project showing alpha suppression during mental arithmetic | NumPy, pandas, SciPy, MNE |
 | [Academic Factors Analysis](https://github.com/Sadia-Sultana-Tithi/academic-factors-analysis) | Survey study of lifestyle, socio-economic and psychological factors behind university students' CGPA | Survey design, statistics |
 
-### Health data science & explainable AI
+### Data science, SQL & explainable AI
 | Project | What it does | Stack |
 |---|---|---|
 | [Readmission Risk Model](https://github.com/Sadia-Sultana-Tithi/readmission-risk-model) | 30-day hospital readmission prediction, comparing models trained on real vs synthetic (CTGAN, TVAE, Gaussian Copula) data | scikit-learn, SDV |
 | [Vaccine Hesitancy Prediction](https://github.com/Sadia-Sultana-Tithi/Vaccine-Hesitancy-Prediction) | Explainable ML for COVID-19 vaccine hesitancy from a household survey in Bangladesh | scikit-learn, XGBoost, SHAP |
 | [ARI Prediction](https://github.com/Sadia-Sultana-Tithi/ARI-prediction-analysis) | Acute respiratory infection in children under five (BDHS 2017-18), with a rural vs urban comparison | scikit-learn, SHAP, statsmodels |
+| [Olist E-commerce SQL Analysis](https://github.com/Sadia-Sultana-Tithi/Olist-Ecommerce-SQL-Analysis) | What makes customers leave bad reviews? 100k orders across 9 tables, with joins, CTEs and window functions; late delivery is the main driver | SQL (SQLite), pandas, statsmodels |
 | [Data Analysis with R](https://github.com/Sadia-Sultana-Tithi/data_analysis_with_R) | End-to-end statistical analysis of diabetes risk factors in R Markdown | R, R Markdown |
 
 ### Web development
@@ -44,11 +47,11 @@
 ### Collaborative projects
 | Project | What it does | Stack |
 |---|---|---|
-| [Juvenile Recidivism Prediction](https://github.com/IsrakaJahir/Advancing-recidivism-prediction-for-male-juvenile-offenders-A-machine-learning-approach) | Machine learning and explainable AI (LIME) to predict recidivism among male juvenile offenders using the SAVRY risk-assessment dataset from Hunan, China | scikit-learn, imbalanced-learn, LIME |
+| [Juvenile Recidivism Prediction](https://github.com/IsrakaJahir/Advancing-recidivism-prediction-for-male-juvenile-offenders-A-machine-learning-approach) | Leak-free machine learning and explainable AI (SHAP, LIME) to predict violent reoffending among male juvenile offenders from the SAVRY risk assessment | scikit-learn, imbalanced-learn, SHAP |
 | [Vulnerable Code Detection (CSE 525)](https://github.com/donnowhattodo/CSE-525-Computer-Security) | NLP system that flags vulnerable code snippets in open-source repositories, using CodeBERT, knowledge distillation and DPO | PyTorch, Transformers |
-| [Schoolaboration](https://github.com/IsrakaJahir/Schoolaboration-Academic-Solution) | Academic collaboration platform with courses, calendar, exams, notes, reminders, to-do lists and team projects | HTML, CSS, JavaScript, PHP |
-| [Safari Travel](https://github.com/IsrakaJahir/Safari-Travel-solution) | Travel guide to destinations across Bangladesh, with division pages, an admin panel and user experiences | PHP, MySQL, HTML, CSS |
-| [Furniture E-commerce with Laravel](https://github.com/IsrakaJahir/Furniture-E-commerce-Website-tailwindcss-with-Laravel) | Laravel version of the furniture store front end | Laravel, Tailwind CSS |
+| [Schoolaboration](https://github.com/IsrakaJahir/Schoolaboration-Academic-Solution) | Academic collaboration platform for sharing files with classmates, course libraries, notes and tasks; rebuilt with tests and CI | Next.js, TypeScript, Tailwind, Drizzle |
+| [Safari Travel](https://github.com/IsrakaJahir/Safari-Travel-solution) | Travel guide to destinations across Bangladesh, with division pages, a secured admin panel and user experiences | PHP, MySQL, HTML, CSS |
+| [Furniture E-commerce with Laravel](https://github.com/IsrakaJahir/Furniture-E-commerce-Website-tailwindcss-with-Laravel) | Laravel storefront with a product catalogue, category filters, search and feature tests | Laravel, Tailwind CSS |
 | [NSU-CEC Website](https://github.com/Barkotullah02/website_for_NSUCEC) | Club website with a PHP/MySQL admin panel for posts and members | PHP, MySQL, Bootstrap |
 
 <!-- part 2 -->
