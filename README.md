@@ -41,6 +41,16 @@
 | [Furniture E-commerce](https://github.com/Sadia-Sultana-Tithi/Furniture-E-commerce-Website-tailwindcss) · [TrendTalk Blog](https://github.com/Sadia-Sultana-Tithi/Blog-Template-Design-tailwindcss) | Responsive multi-page front ends | Tailwind CSS |
 | [Amazon Clone](https://github.com/Sadia-Sultana-Tithi/Amazon-Clone) · [Tic Tac Toe](https://github.com/Sadia-Sultana-Tithi/tic-tac-toe-javascript) | Responsive layout practice and a two-player game with scoreboard | HTML, CSS, JavaScript |
 
+### Collaborative projects
+| Project | What it does | Stack |
+|---|---|---|
+| [Juvenile Recidivism Prediction](https://github.com/IsrakaJahir/Advancing-recidivism-prediction-for-male-juvenile-offenders-A-machine-learning-approach) | Machine learning and explainable AI (LIME) to predict recidivism among male juvenile offenders using the SAVRY risk-assessment dataset from Hunan, China | scikit-learn, imbalanced-learn, LIME |
+| [Vulnerable Code Detection (CSE 525)](https://github.com/donnowhattodo/CSE-525-Computer-Security) | NLP system that flags vulnerable code snippets in open-source repositories, using CodeBERT, knowledge distillation and DPO | PyTorch, Transformers |
+| [Schoolaboration](https://github.com/IsrakaJahir/Schoolaboration-Academic-Solution) | Academic collaboration platform with courses, calendar, exams, notes, reminders, to-do lists and team projects | HTML, CSS, JavaScript, PHP |
+| [Safari Travel](https://github.com/IsrakaJahir/Safari-Travel-solution) | Travel guide to destinations across Bangladesh, with division pages, an admin panel and user experiences | PHP, MySQL, HTML, CSS |
+| [Furniture E-commerce with Laravel](https://github.com/IsrakaJahir/Furniture-E-commerce-Website-tailwindcss-with-Laravel) | Laravel version of the furniture store front end | Laravel, Tailwind CSS |
+| [NSU-CEC Website](https://github.com/Barkotullah02/website_for_NSUCEC) | Club website with a PHP/MySQL admin panel for posts and members | PHP, MySQL, Bootstrap |
+
 <!-- part 2 -->
 
 # 💻 Tech Stack
