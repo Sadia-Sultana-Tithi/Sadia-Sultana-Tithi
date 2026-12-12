@@ -28,6 +28,12 @@
 | [30 Days of Python for Neuroscience](https://github.com/Sadia-Sultana-Tithi/30-Day-Python-for-Neuroscience) | My learning log from a month of Python for neuroscience: notes and practice, ending with an EEG project on alpha waves during mental arithmetic | NumPy, pandas, SciPy, MNE |
 | [Academic Factors Analysis](https://github.com/Sadia-Sultana-Tithi/academic-factors-analysis) | Survey study of lifestyle, socio-economic and psychological factors behind university students' CGPA | Survey design, statistics |
 
+### Digital mental health: research proposals & literature reviews
+| Project | What it does | Stack |
+|---|---|---|
+| [AI-Simulated Patients for PTSD Therapist Training](https://github.com/Sadia-Sultana-Tithi/AI-Simulated-Patients-PTSD-Training) | Research protocol for training early-career therapists with AI-simulated PTSD patients and human-reviewed AI supervisor feedback: literature review of 160 studies, evidence validation, three-phase design with an RCT, pilot survey | Systematic search (OpenAlex), Excel, Python, Markdown |
+| [Eye Tracking for Body Image in Anorexia](https://github.com/Sadia-Sultana-Tithi/Eye-Tracking-Body-Image-Anorexia) | Literature review of 34 studies validating an eye-tracking attention-training intervention for body image distortion in a male anorexia nervosa case | Literature review, Excel, BibTeX |
+
 ### Data science, SQL & explainable AI
 | Project | What it does | Stack |
 |---|---|---|
